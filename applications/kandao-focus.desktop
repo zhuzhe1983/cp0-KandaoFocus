@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Kandao Focus
+Exec=/usr/share/APPLaunch/bin/M5CardputerZero-KandaoFocus
+Terminal=false
+Icon=share/images/kandao-focus.png
+Type=Application

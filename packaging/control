@@ -1,0 +1,14 @@
+Package: kandao-focus
+Version: 0.1.0-m5stack1
+Architecture: arm64
+Maintainer: Zhu Zhe <1917345+zhuzhe1983@users.noreply.github.com>
+Section: APPLaunch
+Priority: optional
+Depends: libc6, libstdc++6, libcurl4t64 | libcurl4, libjpeg62-turbo | libjpeg8, libinput10, libxkbcommon0, libudev1, ca-certificates, fonts-dejavu-core
+Homepage: https://github.com/zhuzhe1983/cp0-KandaoFocus
+Description: Kandao Focus PTZ camera controller for CardputerZero
+ Native 320x170 LVGL 9.5 controller for Kandao Focus (3283:1110) motorized
+ gimbal cameras over USB direct UVC/V4L2 or LAN ESP32 Focus Bridge.
+ Supports live MJPEG preview, bounded pan/tilt control with host STOP safety,
+ AI tracking toggle, snapshot capture, WS-Discovery, video mode switching,
+ UVC image controls, USB recovery, and bridge Wi-Fi setup.

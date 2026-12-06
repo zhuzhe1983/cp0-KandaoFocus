@@ -1,0 +1,2 @@
+# Allow non-root local users (e.g. pi) to send UVC XU EP0 control transfers to Kandao Focus (3283:1110)
+SUBSYSTEM=="usb", ATTR{idVendor}=="3283", ATTR{idProduct}=="1110", MODE="0666", GROUP="video"
