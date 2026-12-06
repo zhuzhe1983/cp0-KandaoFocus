@@ -5,6 +5,10 @@ Native 320 × 170 LVGL 9.5 controller for **Kandao Focus (`3283:1110`)** motoriz
 - **CardputerZero App Repository**: <https://github.com/zhuzhe1983/cp0-KandaoFocus>
 - **ESP32 Focus Bridge Firmware (Wi-Fi / ONVIF / MJPEG / REST Bridge)**: <https://github.com/zhuzhe1983/esp32-KandaoFocus>
 
+## Power Supply Note (USB Direct)
+
+> **Warning / 供电提示**：纯 CardputerZero 通过 USB 直连 Kandao Focus 电动云台摄像头时，在开启视频流或驱动云台电机瞬间可能会出现**供电不足导致摄像头重启/掉线**的情况。建议在 USB 直连模式下使用**带辅助供电的 USB 分线/Hub 或外接 5V 辅助供电**；若需独立供电与无线控制，也可搭配 [esp32-KandaoFocus](https://github.com/zhuzhe1983/esp32-KandaoFocus) 桥接使用。
+
 ## Screenshots
 
 | Live Viewfinder | Targets & Discovery | Camera Settings | Video Modes |
