@@ -1,19 +1,48 @@
-# Kandao Focus for CardputerZero
+<div align="center">
+  <img src="share/images/kandao-focus.png" width="96" height="96" alt="Kandao Focus Icon" />
+  <h1>Kandao Focus for CardputerZero</h1>
+  <p><strong>Native 320 × 170 LVGL 9.5 PTZ controller for Kandao Focus (<code>3283:1110</code>) motorized gimbal cameras on CardputerZero</strong></p>
+  <p>USB Direct (UVC XU + V4L2) · LAN ESP32 Focus Bridge · Live Preview · Bounded PTZ &amp; STOP Safety · AI Tracking · Snapshots</p>
+  <p>
+    <a href="https://github.com/zhuzhe1983/esp32-KandaoFocus">ESP32 Focus Bridge Firmware</a> ·
+    <a href="https://github.com/zhuzhe1983/cp0-rakazo">Rakazo (Built-in Camera Skill)</a> ·
+    <a href="https://cardputer.cc">CardputerZero Store</a>
+  </p>
+</div>
 
-Native 320 × 170 LVGL 9.5 controller for **Kandao Focus (`3283:1110`)** motorized PTZ gimbal cameras on CardputerZero.
-
-- **CardputerZero App Repository**: <https://github.com/zhuzhe1983/cp0-KandaoFocus>
-- **ESP32 Focus Bridge Firmware (Wi-Fi / ONVIF / MJPEG / REST Bridge)**: <https://github.com/zhuzhe1983/esp32-KandaoFocus>
-
-## Power Supply Note (USB Direct)
-
-> **Warning / 供电提示**：纯 CardputerZero 通过 USB 直连 Kandao Focus 电动云台摄像头时，在开启视频流或驱动云台电机瞬间可能会出现**供电不足导致摄像头重启/掉线**的情况。建议在 USB 直连模式下使用**带辅助供电的 USB 分线/Hub 或外接 5V 辅助供电**；若需独立供电与无线控制，也可搭配 [esp32-KandaoFocus](https://github.com/zhuzhe1983/esp32-KandaoFocus) 桥接使用。
+---
 
 ## Screenshots
 
-| Live Viewfinder | Targets & Discovery | Camera Settings | Video Modes |
-| --- | --- | --- | --- |
-| ![Live](store/screenshots/kandao-live-320x170.png) | ![Targets](store/screenshots/kandao-targets-320x170.png) | ![Settings](store/screenshots/kandao-settings-320x170.png) | ![Video](store/screenshots/kandao-video-320x170.png) |
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="store/screenshots/kandao-live-320x170.png" width="340" alt="Live Viewfinder &amp; PTZ Control" /><br />
+      <b>Live 16:9 Viewfinder &amp; D-Pad PTZ HUD</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="store/screenshots/kandao-targets-320x170.png" width="340" alt="USB Direct &amp; LAN Bridge Discovery" /><br />
+      <b>USB Direct &amp; ONVIF WS-Discovery Targets</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="store/screenshots/kandao-settings-320x170.png" width="340" alt="Camera Settings &amp; Bridge Wi-Fi" /><br />
+      <b>PTZ Tuning, Image Controls, USB Recovery &amp; Wi-Fi</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="store/screenshots/kandao-video-320x170.png" width="340" alt="Video Modes" /><br />
+      <b>Video Mode Switching (720p / 1080p / 4K / H.264)</b>
+    </td>
+  </tr>
+</table>
+
+> **Warning / 供电提示（USB 直连）**：纯 CardputerZero 通过 USB 直连 Kandao Focus 电动云台摄像头时，在开启视频流或驱动云台电机瞬间可能会出现**供电不足导致摄像头重启/掉线**的情况。建议在 USB 直连模式下使用**带辅助供电的 USB 分线/Hub 或外接 5V 辅助供电**；若需独立供电与无线远程控制，推荐搭配 **[esp32-KandaoFocus](https://github.com/zhuzhe1983/esp32-KandaoFocus)** ESP32 网络桥接固件使用。
+
+## Related Projects
+
+- **CardputerZero App Repository**: <https://github.com/zhuzhe1983/cp0-KandaoFocus>
+- **ESP32 Focus Bridge Firmware (Wi-Fi / ONVIF / RTSP / MJPEG / REST Bridge)**: <https://github.com/zhuzhe1983/esp32-KandaoFocus>
 
 ## Features
 
